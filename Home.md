@@ -1,1 +1,1 @@
-Welcome to the BeaconChain wiki!
+Artemis is an implementation of the [beacon chain specification](https://github.com/ethereum/eth2.0-specs/blob/master/specs/core/0_beacon-chain.md) in Java.
