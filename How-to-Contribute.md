@@ -34,4 +34,4 @@ You should create a personal fork and create feature branches there when you nee
 ## Suggestions
 
 ## Discussion Etiquette
-In order to keep the conversation clear and transparent, please limit discussion to English and keep things on topic with the issue. Be considerate to others and try to be courteous and professional at all times. Please read [Contributor Code of Conduct](https://github.com/ConsenSys/ethql/wiki/Contributor-Code-of-Conduct).
+In order to keep the conversation clear and transparent, please limit discussion to English and keep things on topic with the issue. Be considerate to others and try to be courteous and professional at all times. Please read [Contributor Code of Conduct](https://github.com/PegaSysEng/artemis/blob/master/CODE-OF-CONDUCT.md).
