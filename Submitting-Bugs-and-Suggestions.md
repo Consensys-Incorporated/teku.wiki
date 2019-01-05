@@ -1,5 +1,5 @@
 ### Before Submitting an Issue
-First, please do a search in [open issues](https://github.com/consensys/ethql/issues) to see if the issue or feature request has already been filed.
+First, please do a search in [open issues](https://github.com/PegaSysEng/issues) to see if the issue or feature request has already been filed.
 
 If you find your issue already exists, make relevant comments and add your reaction. Use a reaction in place of a "+1" comment.
 
@@ -21,4 +21,4 @@ Please remember to do the following:
 * Simplify your code around the issue so we can better isolate the problem.
 
 ## Contributing Fixes
-If you are interested in fixing issues and contributing directly to the code base, please see the section [How to Contribute](https://github.com/Microsoft/vscode/wiki/How-to-Contribute).
+If you are interested in fixing issues and contributing directly to the code base, please see the section [How to Contribute](https://github.com/PegaSysEng/artemis/wiki/How-to-Contribute).
