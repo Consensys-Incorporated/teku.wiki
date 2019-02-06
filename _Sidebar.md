@@ -9,8 +9,8 @@
 * [Feedback Channels](https://github.com/PegaSysEng/artemis/wiki/Feedback-Channels)
 * [Coding Guidelines](https://github.com/PegaSysEng/artemis/wiki/Coding-Guidelines)
 * [Governance](https://github.com/PegaSysEng/artemis/wiki/Governance)
-* [Contributor License Agreement](https://github.com/PegaSysEng/artemis/blob/master/CLA.md)
-* [Contributor Code of Conduct](https://github.com/PegaSysEng/artemis/blob/master/CODE-OF-CONDUCT.md)
+* [Contributor License Agreement](https://github.com/PegaSysEng/artemis/wiki/CLA)
+* [Contributor Code of Conduct](https://github.com/PegaSysEng/artemis/wiki/Code-of-Conduct)
 
 ### [FAQ](https://github.com/PegaSysEng/artemis/wiki/FAQ)
 
