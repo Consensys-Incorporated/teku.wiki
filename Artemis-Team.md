@@ -32,3 +32,10 @@ Software Engineer
 * Github: [dangerousfood](https://github.com/dangerousfood)
 * Email: [joseph.delong@consensys.net](joseph.delong@consensys.net)
 * Twitter: [@josephdelong](http://twitter.com/josephdelong)
+
+### Cem Ozer
+Software Engineer
+
+* Github: [cemozerr](https://github.com/cemozerr)
+* Email: [cem.ozer@consensys.net](cem.ozer@consensys.net)
+* Twitter: [@cemozer_](http://twitter.com/cemozer_)
