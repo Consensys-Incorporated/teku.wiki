@@ -1,5 +1,5 @@
 ### Ben Edgington 
-Founder and R&D Lead
+Java Newbie and Maintainer of Eccentric Spellings
 
 * Github: [benjaminion](https://github.com/benjaminion)
 * Email: [ben.edgington@consensys.net](mailto:ben.edgington@consensys.net)
