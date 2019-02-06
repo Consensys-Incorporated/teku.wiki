@@ -4,7 +4,7 @@
 * [Quickstart](https://github.com/PegaSysEng/artemis/wiki/Quickstart)
 
 ### For Contributors
-* [How to Contribute](https://github.com/PegaSysEng/artemis/wiki/How-to-Contribute)
+* [So You Want to Contribute to Artemis?](https://github.com/PegaSysEng/artemis/wiki/So-you-want-to-contribute-to-Artemis%3F)
 * [Submitting Bugs and Suggestions](https://github.com/PegaSysEng/artemis/wiki/Submitting-Bugs-and-Suggestions)
 * [Feedback Channels](https://github.com/PegaSysEng/artemis/wiki/Feedback-Channels)
 * [Coding Guidelines](https://github.com/PegaSysEng/artemis/wiki/Coding-Guidelines)
