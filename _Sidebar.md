@@ -1,8 +1,5 @@
 ### [Home](https://github.com/PegaSysEng/artemis/wiki)
 
-### Setup
-* [Quickstart](https://github.com/PegaSysEng/artemis/wiki/Quickstart)
-
 ### For Contributors
 * [So You Want to Contribute to Artemis?](https://github.com/PegaSysEng/artemis/wiki/So-you-want-to-contribute-to-Artemis%3F)
 * [Submitting Bugs and Suggestions](https://github.com/PegaSysEng/artemis/wiki/Submitting-Bugs-and-Suggestions)
