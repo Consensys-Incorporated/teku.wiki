@@ -14,3 +14,6 @@
 ### Team
 * [Artemis Team](https://github.com/PegaSysEng/artemis/wiki/Artemis-Team)
 * [About PegaSys](https://github.com/PegaSysEng/artemis/wiki/About-Pegasys)
+
+### Meeting Notes
+* [4.1.19](https://github.com/PegaSysEng/artemis/wiki/4.1.19)
