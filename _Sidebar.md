@@ -16,5 +16,7 @@
 * [About PegaSys](https://github.com/PegaSysEng/artemis/wiki/About-Pegasys)
 
 ### Meeting Notes
+* [5.15.19](https://github.com/PegaSysEng/artemis/wiki/5.15.19)
+* [5.8.19](https://github.com/PegaSysEng/artemis/wiki/5.8.19)
 * [5.1.19](https://github.com/PegaSysEng/artemis/wiki/5.1.19)
 * [4.24.19](https://github.com/PegaSysEng/artemis/wiki/4.24.19)
