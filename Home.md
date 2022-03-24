@@ -4,4 +4,6 @@ For more information on Teku including installation, tutorials and reference inf
 
 For the latest releases and changelog see the [releases page](https://github.com/ConsenSys/teku/releases).
 
+Join the community in [our Discord](https://discord.gg/7hPv2T6).
+
 [Post incident reviews](https://github.com/ConsenSys/teku/wiki/Post-Incident-Reviews) are available for high priority incidents involving Teku.
