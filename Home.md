@@ -1,3 +1,5 @@
-Welcome! Artemis is an implementation of the [beacon chain specification](https://github.com/ethereum/eth2.0-specs/blob/master/specs/core/0_beacon-chain.md) in Java.
+Teku is an open-source Ethereum consensus client (sometimes called an Ethereum 2.0 client) written in Java. Teku contains a full beacon node implementation and a validator client for participating in consensus.
 
-We have some guidelines on how to contribute, relevant communication channels for Artemis, FAQs, and about the team on the sidebar. Please explore!
+For more information on Teku including installation, tutorials and reference information see the [user documentation](https://docs.teku.consensys.net).
+
+For the latest releases and changelog see the [releases page](https://github.com/ConsenSys/teku/releases).
