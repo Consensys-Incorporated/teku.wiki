@@ -1,5 +1,3 @@
-# Post Incident Review: Deposit Processing Performance
-
 ## Incident Overview
 
 On March 15 2022 from approximately 17:02 UTC (slot 3378308) a large number of Teku nodes began exhibiting increased garbage collection activity resulting in high CPU usage. Depending on the node this persisted for 30-60 minutes and may have caused the node to fall behind.
