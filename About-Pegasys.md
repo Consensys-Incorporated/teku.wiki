@@ -1,5 +1,0 @@
-[![](https://camo.githubusercontent.com/ad290d265ee984b838fb37556666633ed7ddb7cd/68747470733a2f2f7261772e6769746875622e636f6d2f436f6e73656e5379732f657468716c2f6d61737465722f6c6f676f2e7376673f73616e6974697a653d74727565)](https://pegasys.tech/?utm_source=github&utm_medium=source&utm_campaign=ethql)PegaSys’ mission is to build blockchain solutions ready for production in business environments. We are committed to open source, and are creating a framework for collaborative innovation for the public-chain community and leading enterprises.
-
-Our team is composed of engineers leading in the areas of big data processing, applied cryptography, open source computing, cloud services, and blockchain development.
-
-[Learn more about PegaSys.](https://pegasys.tech/?utm_source=github&utm_medium=source&utm_campaign=ethql)
