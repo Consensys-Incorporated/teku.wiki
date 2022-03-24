@@ -1,6 +1,6 @@
 ### [Home](https://github.com/ConsenSys/teku/wiki)
 
-### For Contributors
+### Useful Links
 * [User Documentation](https://docs.teku.consensys.net)
 * [Teku REST API reference documentation](https://consensys.github.io/teku/)
 * [Teku issues](https://github.com/ConsenSys/teku/issues)
